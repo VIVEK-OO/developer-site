@@ -36,8 +36,15 @@
       const url = kind === "play" ? cfg.playStoreUrl : cfg.macAppUrl;
       if (url && url !== "#") {
         btn.setAttribute("href", url);
-        btn.setAttribute("target", "_blank");
-        btn.setAttribute("rel", "noopener noreferrer");
+        if (/^https?:\/\//i.test(url)) {
+          btn.setAttribute("target", "_blank");
+          btn.setAttribute("rel", "noopener noreferrer");
+        } else {
+          btn.setAttribute("download", "");
+          btn.addEventListener("click", () => {
+            showToast(`Downloading ${cfg.appName || "BridgeMac"}...`);
+          });
+        }
       } else {
         btn.addEventListener("click", (e) => {
           e.preventDefault();

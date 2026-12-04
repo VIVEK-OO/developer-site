@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   // Store & Download Links (set url to "#" or "" while pre-release / in review)
   playStoreUrl: "",
   playStoreStatus: "Coming to Google Play",
-  macAppUrl: "",
+  macAppUrl: "downloads/BridgeMac-macOS.dmg",
   macAppStatus: "macOS 13+ (Apple Silicon & Intel)",
 
   // Metadata
