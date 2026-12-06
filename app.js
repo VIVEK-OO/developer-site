@@ -33,7 +33,11 @@
     // Bind dynamic store/download buttons
     document.querySelectorAll("[data-store-link]").forEach((btn) => {
       const kind = btn.getAttribute("data-store-link");
-      const url = kind === "play" ? cfg.playStoreUrl : cfg.macAppUrl;
+      const url = {
+        play: cfg.playStoreUrl,
+        mac: cfg.macAppUrl,
+        android: cfg.androidAppUrl,
+      }[kind];
       if (url && url !== "#") {
         btn.setAttribute("href", url);
         if (/^https?:\/\//i.test(url)) {
@@ -51,7 +55,7 @@
           const label =
             kind === "play"
               ? `${cfg.appName || "App"} Android companion is preparing for Google Play release.`
-              : `${cfg.appName || "App"} for macOS installer will be published soon.`;
+              : `${cfg.appName || "App"} installer will be published soon.`;
           showToast(label);
         });
       }

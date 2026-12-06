@@ -107,6 +107,32 @@
         <section class="doc-card">
           <h2>Frequently Asked Questions</h2>
 
+          <details class="faq-item" open>
+            <summary>
+              <span>How do I pair my Android phone with my Mac?</span>
+            </summary>
+            <p>
+              Install the current BridgeMac release on both devices. Connect
+              them to the same Wi-Fi network and allow local network access on
+              the Mac when prompted. On the Mac, open Devices and select Pair
+              New Device. On Android, open BridgeMac, then Devices and Scan
+              QR code. For manual pairing, copy the code from Mac and paste it
+              into Enter pairing code manually on Android. Both use the same
+              invitation, which expires after three minutes.
+            </p>
+          </details>
+
+          <details class="faq-item" id="usb-setup" open>
+            <summary><span>How do I connect over USB?</span></summary>
+            <ol>
+              <li>Unlock your Android phone and connect it directly to your Mac with a USB data cable. Approve the accessory on the Mac if prompted.</li>
+              <li>On Android, search Settings for <strong>USB tethering</strong> and turn it on. If the switch is greyed out, reconnect the cable or try a different data cable and port.</li>
+              <li>If the Mac still shows cable detected, install the bundled USB helper using Terminal and an administrator account. If BridgeMac is in Applications, run <code>sudo /Applications/BridgeMac.app/Contents/Resources/install_usb_helper.sh</code>. Toggle USB tethering off and on after installation.</li>
+              <li>When the Mac shows USB tethering ready, generate a fresh QR code under Devices and scan it in BridgeMac on Android. Already paired phones reconnect over USB when the path is available.</li>
+            </ol>
+            <p>USB debugging is unnecessary. Leave phone internet sharing off in BridgeMac to keep the Mac’s usual internet route while syncing over USB.</p>
+          </details>
+
           <details class="faq-item">
             <summary><span>Which entry enables BridgeMac Accessibility?</span></summary>
             <p>
@@ -115,19 +141,6 @@
               was called <strong>Link Remote Control</strong>. Accessibility is
               optional for pairing and helps with background clipboard sync and
               remote control.
-            </p>
-          </details>
-
-
-          <details class="faq-item" open>
-            <summary>
-              <span>How do I pair my Android phone with my Mac?</span>
-            </summary>
-            <p>
-              Ensure both your Mac and Android device are connected to the same
-              Wi-Fi network (or connected via USB cable). Open the companion app
-              on your Mac, reveal the pairing QR code, and scan it using the
-              Android app.
             </p>
           </details>
 
@@ -177,7 +190,7 @@
             <li>
               <strong>macOS:</strong>
               <span data-config="macAppStatus"
-                >macOS 13+ (Apple Silicon &amp; Intel)</span
+                >macOS 14+ (Apple Silicon &amp; Intel)</span
               >
             </li>
             <li>

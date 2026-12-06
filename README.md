@@ -23,3 +23,11 @@ After deploying the `developer-site/` folder to Cloudflare Pages, Vercel, Netlif
 - **Privacy Policy URL:** `https://yourdomain.com/privacy.html`
 - **Support / Help URL:** `https://yourdomain.com/support.html`
 - **Support Email:** Matches `supportEmail` in `config.js` (also use a real monitored email address for Google Play verification).
+
+## Versioned downloads
+
+Deploy the matching Mac DMG and Android APK together with the site. For Android 1.0.5 and macOS 1.0.4, place them at
+`downloads/BridgeMac-macOS-1.0.4.dmg` and `downloads/BridgeMac-Android-1.0.5.apk`.
+Build the Mac app with `./mac/build_app.sh` and Android with `cd android && ./gradlew :app:assembleRelease`.
+Use a Developer ID–signed, notarized Mac disk image and a signed Android release APK for public distribution.
+Existing paired installations can scan a new QR code after updating both apps to enable encrypted sessions.
