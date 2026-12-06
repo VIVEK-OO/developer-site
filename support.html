@@ -12,7 +12,7 @@
     />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="config.js"></script>
+    <script src="config.js?v=1.0.7"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -161,9 +161,15 @@
               <span>My Mac doesn’t appear automatically over Wi-Fi.</span>
             </summary>
             <p>
-              Some public or guest Wi-Fi networks enable AP/client isolation
-              that blocks local mDNS/Bonjour discovery. Try switching to a
-              private Wi-Fi network or connecting your phone to your Mac via USB.
+              Open BridgeMac on the Mac you want to pair, generate a new QR
+              code there, and keep that screen open. Each QR is for the Mac that
+              generated it. If Android shows a previously paired Mac, choose
+              Forget Mac on Home before scanning a fresh code. Disconnect device
+              pauses the current session and keeps the pairing. On macOS, allow BridgeMac under System Settings →
+              Privacy &amp; Security → Local Network if that setting is available.
+              If Firewall is enabled, allow incoming connections for BridgeMac.
+              Guest Wi-Fi can block traffic between devices on the same network.
+              Try a private Wi-Fi network or follow the USB setup above.
             </p>
           </details>
 

@@ -23,12 +23,12 @@ window.SITE_CONFIG = {
   // Store & Download Links (set url to "#" or "" while pre-release / in review)
   playStoreUrl: "",
   playStoreStatus: "Coming to Google Play",
-  macAppUrl: "https://github.com/VIVEK-OO/developer-site/releases/download/v1.0.5/BridgeMac-macOS-1.0.4.dmg",
-  androidAppUrl: "https://github.com/VIVEK-OO/developer-site/releases/download/v1.0.5/BridgeMac-Android-1.0.5.apk",
+  macAppUrl: "https://github.com/VIVEK-OO/developer-site/releases/download/v1.0.7/BridgeMac-macOS-1.0.7.dmg",
+  androidAppUrl: "https://github.com/VIVEK-OO/developer-site/releases/download/v1.0.7/BridgeMac-Android-1.0.7.apk",
   macAppStatus: "macOS 14+ (Apple Silicon & Intel)",
 
   // Metadata
-  appVersion: "1.0.5",
+  appVersion: "1.0.7",
   androidMinSdk: "Android 10+",
   privacyLastUpdated: "November 2026",
 };
