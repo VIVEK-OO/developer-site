@@ -26,8 +26,16 @@ After deploying the `developer-site/` folder to Cloudflare Pages, Vercel, Netlif
 
 ## Versioned downloads
 
-Deploy the matching Mac DMG and Android APK together with the site. For 1.0.7, place them at
-`downloads/BridgeMac-macOS-1.0.7.dmg` and `downloads/BridgeMac-Android-1.0.7.apk`.
+Deploy the matching Mac DMG and Android APK together with the site. For 1.0.8, place them at
+`downloads/BridgeMac-macOS-1.0.8.dmg` and `downloads/BridgeMac-Android-1.0.8.apk`.
 Build the Mac app with `./mac/build_app.sh` and Android with `cd android && ./gradlew :app:assembleRelease`.
 Use a Developer ID–signed, notarized Mac disk image and a signed Android release APK for public distribution.
 Existing paired installations can scan a new QR code after updating both apps to enable encrypted sessions.
+
+## Public-release checks
+
+- Build Android with the existing release signing key. Verify both a clean installation and an in-place upgrade from the last website APK.
+- For public Mac distribution, set `BRIDGEMAC_PUBLIC_RELEASE=1`, `BRIDGEMAC_SIGNING_IDENTITY` to the Developer ID Application identity, and `BRIDGEMAC_NOTARY_PROFILE` to a saved `notarytool` Keychain profile before running `./mac/build_app.sh`. Publish the stapled DMG.
+- Test the downloaded builds on a Mac user account with no BridgeMac Keychain entries and an Android installation with no pairing record. Use each Mac’s fresh QR code and verify a second, independently paired device pair can connect while the first pair stays connected.
+- Check Intel and Apple Silicon Macs, first launch after downloading, Local Network and Firewall prompts, incorrect and expired invitations, Disconnect, Forget Mac, and reconnect after changing networks.
+- Pairing uses local TCP port 8766 on Mac and the connected session uses TCP port 8765 on Android. Devices need a reachable local path over Wi-Fi or USB tethering. Use a private Wi-Fi network when a guest network blocks device-to-device connections.
