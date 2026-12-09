@@ -12,7 +12,7 @@
     />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="config.js?v=1.0.8"></script>
+    <script src="config.js?v=1.0.9"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -106,7 +106,7 @@
 
         <section class="doc-card">
           <h2>Frequently Asked Questions</h2>
-          <p>The macOS 1.0.8 installer is an ad-hoc-signed test build. Apple notarization is pending.</p>
+          <p>The macOS 1.0.9 installer is an ad-hoc-signed test build. Apple notarization is pending.</p>
 
           <details class="faq-item" open>
             <summary>
@@ -120,6 +120,15 @@
               QR code. For manual pairing, copy the code from Mac and paste it
               into Enter pairing code manually on Android. Both use the same
               invitation, which expires after three minutes.
+            </p>
+            <p>
+              If the Mac is using your phone’s hotspot, check that the Mac
+              has joined that hotspot before generating the QR code. If
+              pairing fails, check Local Network access and allow incoming
+              connections for BridgeMac in the Mac firewall if enabled.
+              Open Connection Diagnostics in the BridgeMac menu bar on
+              that Mac. Look for “Listener ready” and “Incoming connection
+              reached this Mac” after scanning.
             </p>
           </details>
 
