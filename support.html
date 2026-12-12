@@ -12,7 +12,7 @@
     />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="config.js?v=1.0.9"></script>
+    <script src="config.js?v=1.0.10"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -106,7 +106,7 @@
 
         <section class="doc-card">
           <h2>Frequently Asked Questions</h2>
-          <p>The macOS 1.0.9 installer is an ad-hoc-signed test build. Apple notarization is pending.</p>
+          <p>The macOS 1.0.10 installer is an ad-hoc-signed test build. Apple notarization is pending.</p>
 
           <details class="faq-item" open>
             <summary>
@@ -123,9 +123,15 @@
             </p>
             <p>
               If the Mac is using your phone’s hotspot, check that the Mac
-              has joined that hotspot before generating the QR code. If
-              pairing fails, check Local Network access and allow incoming
-              connections for BridgeMac in the Mac firewall if enabled.
+              has joined that hotspot. If the phone cannot reach the Mac,
+              tap <strong>Connect from Mac</strong> on Android. Keep that
+              screen open. On your Mac, expand <strong>Connect from Mac</strong>
+              under the QR in Devices, enter the phone IP and eight-character
+              code, and click Connect within 90 seconds. Both devices need
+              BridgeMac 1.0.10 or later and a network that lets the Mac reach
+              the phone. If the QR expires, scan a new one.
+            </p>
+            <p>
               Open Connection Diagnostics in the BridgeMac menu bar on
               that Mac. Look for “Listener ready” and “Incoming connection
               reached this Mac” after scanning.
